@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"pugpay","version":"1.0.0","name":"PugPay","environment":"client",
+"entrypoints":{"client":["pug.pay.PugPay"]},
+"depends":{"fabricloader":">=0.19.5","minecraft":"~26.3","java":">=25","fabric-api":"*"}}
